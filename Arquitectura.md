@@ -66,3 +66,14 @@ Dumblewindows_Aplicaciones/
 ├── Unity/      Proyecto DumbleUnity (Unity 6)
 └── README.md   (vacío en la rama develop)
 ```
+
+## Lectura completa en el README
+
+Para una lectura más completa y específica, consulta el README del módulo que te interese:
+
+- [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md)
+- [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md)
+- [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md)
+- [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md)
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

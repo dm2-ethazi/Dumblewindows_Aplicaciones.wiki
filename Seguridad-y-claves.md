@@ -33,3 +33,14 @@ Los CSV de `API/data` pueden contener datos personales o de prueba. Distribuye l
 | Unity: *Acceso denegado* (HTTP 401/403) | Clave incorrecta o cabecera mal configurada |
 | Android: aviso genérico por 401/403 | Falta `API_KEY` o no coincide; con propiedad ausente Gradle genera una cadena vacía |
 | JavaFX: error HTTP con código y detalle | URL, red o clave; si el mensaje contiene la clave, se oculta |
+
+## Lectura completa en el README
+
+Para una lectura más completa y específica, consulta el README del módulo que te interese:
+
+- [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md)
+- [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md)
+- [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md)
+- [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md)
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

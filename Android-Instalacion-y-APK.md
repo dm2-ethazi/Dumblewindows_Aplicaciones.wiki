@@ -64,3 +64,9 @@ No es un fallo como tal: Android Studio no genera la clase `BuildConfig` hasta q
 ## Comprobaciones tras instalar
 
 Con Android Studio: sincroniza el proyecto y compila con **Build → Make Project**. Para una revisión manual, consulta la sección de comprobaciones de la [Guía del código](Android-Guia-del-codigo).
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

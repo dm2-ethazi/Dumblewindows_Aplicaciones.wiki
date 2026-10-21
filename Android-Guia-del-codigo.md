@@ -149,3 +149,9 @@ No edites archivos de `build/`, Binding ni BuildConfig (se regeneran). No cambie
 4. Vuelve al menú y prueba el botón del último detalle abierto.
 5. Gira la pantalla y cambia de idioma; revisa la restauración y las variantes horizontales.
 6. Tras una consulta válida, repítela sin red mientras la caché siga vigente.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

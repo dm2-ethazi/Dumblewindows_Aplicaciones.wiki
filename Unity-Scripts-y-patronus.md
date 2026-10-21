@@ -124,3 +124,9 @@ Edita `TextoDerechos` (dentro de `EtiquetaDerechos → RecuadroDerechos`). Si no
 | Clase base para las ventanas | Comportamiento común sin repetir código |
 | Spritesheets cargados por nombre | Añadir un patronus es añadir un PNG |
 | Tiempo real (`unscaledDeltaTime`) | Funcionan aunque el juego esté en pausa |
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

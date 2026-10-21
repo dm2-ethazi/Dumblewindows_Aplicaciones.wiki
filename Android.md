@@ -43,3 +43,9 @@ secrets.properties (local) → app/build.gradle.kts al compilar
 ```
 
 Cambiar la clave **requiere recompilar**. Detalles en [Seguridad y claves](Seguridad-y-claves).
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

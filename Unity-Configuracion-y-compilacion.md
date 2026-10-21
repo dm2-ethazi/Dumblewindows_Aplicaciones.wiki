@@ -72,3 +72,9 @@ Las compilaciones se hacen desde **File → Build Profiles**. En **Scene List** 
 
 - No hay ratón: el recuadro de derechos se ve **mientras se mantiene el dedo** sobre la etiqueta, y el efecto del botón de salir solo se nota al pulsarlo.
 - El botón de salir cierra la aplicación igual que en Windows.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

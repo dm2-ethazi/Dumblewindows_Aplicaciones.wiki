@@ -54,3 +54,9 @@ El paquete **no incluye** contraseñas del servidor original, bases de datos en 
 - [Instalación y mantenimiento](API-Instalacion-y-mantenimiento)
 - [Endpoints](API-Endpoints)
 - [Pruebas](API-Pruebas)
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

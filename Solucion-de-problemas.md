@@ -52,3 +52,14 @@
 | Los valores se pierden al cerrar Unity | No se guardó la escena |
 | El patronus sale vacío | Falta el PNG; la consola de Unity indica el nombre del archivo |
 | Los cambios de URL/clave no se notan | Esos valores quedan dentro de la build: recompila |
+
+## Lectura completa en el README
+
+Para una lectura más completa y específica, consulta el README del módulo que te interese:
+
+- [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md)
+- [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md)
+- [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md)
+- [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md)
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

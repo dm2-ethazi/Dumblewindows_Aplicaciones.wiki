@@ -118,3 +118,9 @@ Abre `target/site/apidocs/index.html` al terminar. Maven puede descargar el plug
 - Las vistas de alta y consulta por datos usan el namespace de **JavaFX 21**, la versión de Maven.
 - El arranque ya no solicita el icono de 512 px (no existe entre los recursos y provocaba una excepción).
 - Si IntelliJ marca un `onAction` pero la app carga la vista bien, recarga Maven y comprueba el SDK 21 del proyecto y del ejecutor Maven. Distingue ese aviso del editor de una excepción real de `FXMLLoader`.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

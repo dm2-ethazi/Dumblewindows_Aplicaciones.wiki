@@ -77,3 +77,9 @@ Situado al pie del menú lateral, abre un formulario modal para revisar la URL b
 ## Seguridad
 
 El formulario oculta la clave al escribirla, pero **el archivo la guarda en texto plano**. No lo publiques, no lo incluyas en el repositorio ni muestres la clave en capturas. Una clave en un cliente de escritorio no equivale a autenticación individual por usuario. Validar una URL no comprueba que el servidor esté disponible ni que la clave sea válida.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

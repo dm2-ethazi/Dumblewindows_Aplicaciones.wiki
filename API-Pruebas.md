@@ -59,3 +59,9 @@ Si PowerShell bloquea `Activate.ps1`, usa directamente `.\.venv\Scripts\python.e
 - No se consultan los CSV reales, no se envían peticiones a una API desplegada y no se modifican matrículas ni volúmenes Docker.
 - Se sustituyen los controladores externos, las consultas históricas y el bloqueo específico de MariaDB; el CRUD y los modelos usan SQLAlchemy real con SQLite.
 - Son pruebas de **lógica y rutas HTTP**, no de integración contra MariaDB, Oracle, H2, HSQLDB o Derby, ni de concurrencia. Para eso haría falta un despliegue de integración separado con datos desechables.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

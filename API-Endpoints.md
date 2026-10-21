@@ -52,3 +52,9 @@ Si no hay fecha de nacimiento, el campo se omite.
 | Android | `GET /estudiantes` (`name`, `house`, `limit=20`) y `GET /estudiantes/{student_id}` |
 | JavaFX | Todos: consulta por ID y por datos, `POST`, `PUT` y `DELETE` de `/matriculas` |
 | Unity | `GET /estudiantes?name=...&limit=100` |
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

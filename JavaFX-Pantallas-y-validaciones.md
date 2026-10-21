@@ -91,3 +91,9 @@ El selector cambia entre **español, inglés y euskera** sin reiniciar (`message
 ## Diseño visual
 
 `estilos/app.css` centraliza la apariencia. El fondo es `imagenes/hogwarts-background.jpg` (centrado, sin repetición, `cover`). Menú oscuro y formularios claros semitransparentes mantienen el contraste. Los tamaños de letra usan `em`. La ventana empieza en **1100 × 700**, que también es el mínimo.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

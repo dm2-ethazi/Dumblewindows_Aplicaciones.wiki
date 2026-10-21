@@ -77,3 +77,9 @@ Los FXML definen controles y distribución; los controladores responden a las ac
 - [Configuración](JavaFX-Configuracion) (URL, clave, `config.properties`)
 - [Pantallas y validaciones](JavaFX-Pantallas-y-validaciones)
 - [Compilación y ejecución](JavaFX-Compilacion-y-ejecucion) (Maven, fatjar, instalar Java)
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

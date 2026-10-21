@@ -33,3 +33,14 @@ Las matrículas nuevas se crean siempre en la casa **Central** y su ID de vista 
 | Fecha de nacimiento | Se valida | — | Opcional; no posterior a hoy | — |
 
 > Validar el formato **no demuestra** que el estudiante exista. Las validaciones de los clientes evitan peticiones inútiles pero no sustituyen a la del servidor.
+
+## Lectura completa en el README
+
+Para una lectura más completa y específica, consulta el README del módulo que te interese:
+
+- [README de API](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/API/README.md)
+- [README de JavaFX](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/JavaFX/README.md)
+- [README de Android](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Android/README.md)
+- [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md)
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.

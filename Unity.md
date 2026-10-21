@@ -105,3 +105,9 @@ PopupAlumno + PatronusSpriteAnimation     Patronus animado en bucle
 - [Scripts y patronus](Unity-Scripts-y-patronus) (código, animaciones, errores, cómo ampliar)
 
 **Autor:** Ivan Salazar · © 2026 Dumblewindows.
+
+## Lectura completa en el README
+
+Para ampliar la información de este apartado, consulta el [README de Unity](https://github.com/alain8123/Dumblewindows_Aplicaciones/blob/develop/Unity/README.md). Incluye la documentación específica del módulo.
+
+Los enlaces apuntan a la rama **develop**, utilizada como referencia de esta wiki. Comprueba que la versión de tu aplicación corresponda a esa documentación.
