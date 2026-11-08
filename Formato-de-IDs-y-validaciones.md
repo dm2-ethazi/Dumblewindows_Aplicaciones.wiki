@@ -1,8 +1,8 @@
 # Formato de IDs y validaciones
 
 ## Por que el cambio de ID's
-Decidimos cambiar los id's ya que los de prueba proporcionado por el centro de Hogwarts nos parecian algo liosos a la hora de buscarlos mediante el id.
-Por eso optamos por una opcions mas viable ya que sabiendo el nombre, primer apellido y la clase del alumno se puede sacar toda su informacion. 
+Decidimos cambiar los id's ya que los de prueba proporcionado por el centro de Hogwarts nos parecían algo liosos a la hora de buscarlos mediante el id.
+Por eso optamos por una opción mas viable ya que sabiendo el nombre, primer apellido y la clase del alumno se puede sacar toda su información. 
 
 ## Formato del identificador
 
