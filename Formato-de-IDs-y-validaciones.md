@@ -1,5 +1,9 @@
 # Formato de IDs y validaciones
 
+## Por que el cambio de ID's
+Decidimos cambiar los id's ya que los de prueba proporcionado por el centro de Hogwarts nos parecian algo liosos a la hora de buscarlos mediante el id.
+Por eso optamos por una opcions mas viable ya que sabiendo el nombre, primer apellido y la clase del alumno se puede sacar toda su informacion. 
+
 ## Formato del identificador
 
 Los estudiantes se identifican con un ID legible compuesto por la **casa**, el **nombre** y el **primer apellido**:
